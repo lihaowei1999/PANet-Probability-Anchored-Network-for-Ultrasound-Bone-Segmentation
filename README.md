@@ -1,6 +1,6 @@
 # PANet: Probability-Anchored Network for Ultrasound Bone Segmentation
 
-This reference describes the self-contained `PANet.py` implementation of the camera-ready paper **PANet: Probability-Anchored Network for Ultrasound Bone Segmentation**.
+This reference describes the self-contained `PANet.py` implementation of the camera-ready paper **PANet: Probability-Anchored Network for Ultrasound Bone Segmentation** for MICCAI 2026.
 
 PANet introduces a `K`-channel probability space between CNN features and segmentation logits. The network co-updates image features and probability maps through local probability exchange, feature-driven probability bias, and late-stage global probability reasoning.
 
